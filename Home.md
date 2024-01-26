@@ -1,1 +1,1 @@
-Welcome to the HouseHoldInformation wiki!
+Welcome to the HouseHoldInformation wiki!sdjdesjd
