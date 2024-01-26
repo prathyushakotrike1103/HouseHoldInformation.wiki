@@ -76,7 +76,7 @@ Sample Output
  
 
 
-
+![image](https://github.com/prathyushakotrike1103/HouseHoldInformation/assets/63363471/be1df776-16c8-4fa5-a0ce-35d99a66d75a)
 
 
 
