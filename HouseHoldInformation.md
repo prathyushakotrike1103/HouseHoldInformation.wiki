@@ -65,7 +65,7 @@ Unit tests cover various scenarios, including different input formats, edge case
 
 Sample Input
 
-
+![image](https://github.com/prathyushakotrike1103/HouseHoldInformation/assets/63363471/20531579-661e-4b49-b664-9fdbc48780b0)
 
  
 
