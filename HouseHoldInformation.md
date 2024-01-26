@@ -70,7 +70,8 @@ Sample Input
  
 
 Sample Output
- 
+
+https://github.com/prathyushakotrike1103/HouseHoldInformation/assets/63363471/16187b36-f208-46c0-a3bc-2b73bb2f85bc
 
  
 
